@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | default: site.description | strip_html | escape }}">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="sidebar">
+        <span aria-hidden="true">☰</span> Sommaire
+      </button>
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Pawbby <strong>MG-CLB001-EU</strong></span>
+      </a>
+      <a class="github-link" href="{{ site.repo_url }}">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <div class="shell">
+    {% include sidebar.html %}
+    <main id="contenu" class="content">
+      <nav class="breadcrumbs" aria-label="Fil d’Ariane">
+        <a href="{{ '/' | relative_url }}">Accueil</a>
+        {% if page.url != '/' %}<span aria-hidden="true">/</span><span>{{ page.title }}</span>{% endif %}
+      </nav>
+      <article class="doc">
+        <header class="page-header">
+          <p class="eyebrow">{{ page.eyebrow | default: 'Documentation technique' }}</p>
+          <h1>{{ page.title }}</h1>
+          {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+        </header>
+        {{ content }}
+        <footer class="page-footer">
+          <span>Une correction ou une mesure à ajouter ?</span>
+          <a href="{{ site.repo_url }}/edit/main/{{ page.path }}">Proposer une modification sur GitHub ↗</a>
+        </footer>
+      </article>
+    </main>
+  </div>
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const sidebar = document.querySelector('#sidebar');
+    toggle.addEventListener('click', () => {
+      const open = sidebar.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+title: "Pawbby MG-CLB001-EU"
+description: "Documentation communautaire pour comprendre, réparer et documenter la litière connectée Pawbby MG-CLB001-EU."
+url: "https://jero6-sw.github.io"
+baseurl: "/pawbby-mg-clb001-eu"
+repo_url: "https://github.com/Jero6-sw/pawbby-mg-clb001-eu"
+lang: fr
+encoding: utf-8
+markdown: kramdown
+permalink: pretty
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+exclude:
+  - LICENSE
+  - README.md
+  - CONTRIBUTING.md
+  - .github
+  - scripts
+  - vendor
+  - node_modules
