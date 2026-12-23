@@ -10,6 +10,8 @@ Merci de contribuer à ce dossier communautaire. Les mesures reproductibles et l
 4. Lancer `python3 scripts/validate_docs.py`.
 5. Ouvrir une pull request en décrivant les changements et les vérifications effectuées.
 
+Dans les Markdown, utiliser des liens relatifs standard : `docs/page.md` depuis la racine, `page.md` entre pages de `docs/`, et `../assets/images/image.jpg` pour les images. Ne pas utiliser de balises Liquid dans les Markdown ; le plugin Jekyll convertit les liens de pages lors de la génération du site.
+
 ## Étiquettes de preuve
 
 Utiliser explicitement l’un de ces statuts :

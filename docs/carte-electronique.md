@@ -2,7 +2,7 @@
 layout: default
 title: "Carte électronique"
 description: "Photos de la carte principale, composants visibles et cartographie des pads à réaliser."
-permalink: /docs/carte-electronique/
+permalink: /docs/carte-electronique.html
 eyebrow: "Matériel"
 ---
 
@@ -10,24 +10,29 @@ eyebrow: "Matériel"
 
 **[Photo]** La carte porte le texte **PAWBBY-CatLitterBox-Main**. On y distingue un MCU QFP, un module radio identifié comme **WBR3** par les documents FCC, un connecteur FPC, un petit connecteur blanc à 4 broches, le repère **JP11**, un buzzer rond et plusieurs pads de test.
 
-<div class="photo-grid">
-  <figure class="photo-card">
-    <img src="{{ '/assets/images/pcb-overview.jpg' | relative_url }}" alt="Vue générale de la carte principale Pawbby" loading="lazy">
-    <figcaption>Vue générale de la carte principale. Photo fournie par le propriétaire, métadonnées sensibles supprimées.</figcaption>
-  </figure>
-  <figure class="photo-card">
-    <img src="{{ '/assets/images/mcu-gd32f305.jpg' | relative_url }}" alt="Gros plan du microcontrôleur GD32F305VCT6" loading="lazy">
-    <figcaption>MCU principal. Référence <strong>GD32F305VCT6 confirmée par le propriétaire</strong>.</figcaption>
-  </figure>
-  <figure class="photo-card">
-    <img src="{{ '/assets/images/test-pads.jpg' | relative_url }}" alt="Gros plan des pads de test SWD et UART" loading="lazy">
-    <figcaption>Zone de pads de test : les noms doivent être confirmés par continuité.</figcaption>
-  </figure>
-  <figure class="photo-card">
-    <img src="{{ '/assets/images/passive-components.jpg' | relative_url }}" alt="Gros plan de composants passifs de la carte" loading="lazy">
-    <figcaption>Composants passifs et repères sérigraphiés ; aucune fonction n’en est déduite sans mesure.</figcaption>
-  </figure>
-</div>
+### Vue générale de la carte
+
+![Vue générale de la carte principale Pawbby](../assets/images/pcb-overview.jpg)
+
+*Photo fournie par le propriétaire, métadonnées sensibles supprimées.*
+
+### MCU principal
+
+![Gros plan du microcontrôleur GD32F305VCT6](../assets/images/mcu-gd32f305.jpg)
+
+*Référence **GD32F305VCT6 confirmée par le propriétaire**.*
+
+### Pads de test
+
+![Gros plan des pads de test SWD et UART](../assets/images/test-pads.jpg)
+
+*Les noms des pads doivent être confirmés par continuité.*
+
+### Composants passifs
+
+![Gros plan de composants passifs de la carte](../assets/images/passive-components.jpg)
+
+*Aucune fonction n’est déduite des seuls repères sérigraphiés.*
 
 ## Observations à confronter aux mesures
 
@@ -57,4 +62,4 @@ Avec la carte débranchée et un multimètre en mode continuité :
 | `BOOT0` | Pin 94 et niveau au repos | **[À confirmer]** |
 | `BOOT1` | PB2 pin 37 et niveau au repos | **[À confirmer]** |
 
-[Ajouter les résultats dans le journal]({{ '/docs/mesures/' | relative_url }}) · [Voir le brochage GD32F305]({{ '/docs/gd32f305/' | relative_url }})
+[Ajouter les résultats dans le journal](mesures.md) · [Voir le brochage GD32F305](gd32f305.md)

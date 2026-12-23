@@ -2,7 +2,7 @@
 layout: default
 title: "Lecture du firmware par J-Link/SWD"
 description: "Procédure de lecture SWD avec une sonde J-Link, incluant l’identification prudente d’une ancienne sonde IAR."
-permalink: /docs/jlink/
+permalink: /docs/jlink.html
 eyebrow: "Récupération · Procédure conditionnelle"
 ---
 
@@ -26,7 +26,7 @@ Connecter la sonde **seule au PC**, sans la Pawbby, puis ouvrir J-Link Commander
 - `License(s)` ;
 - `VTref`.
 
-Ne pas accepter une mise à jour du firmware de la sonde tant que sa référence OEM exacte n’est pas connue. Conserver la sortie dans [le journal]({{ '/docs/mesures/' | relative_url }}), en masquant le numéro de série si nécessaire.
+Ne pas accepter une mise à jour du firmware de la sonde tant que sa référence OEM exacte n’est pas connue. Conserver la sortie dans [le journal](mesures.md), en masquant le numéro de série si nécessaire.
 
 ## Câblage SWD conditionnel — J-Link 20 broches
 
@@ -76,4 +76,4 @@ sha256sum pawbby-gd32f305.bin
 
 Arrêter la procédure si le device est mal identifié, si la sonde demande une mise à jour inconnue ou si une invite de déblocage apparaît. Consigner le message exact plutôt que d’essayer une opération destructive.
 
-[Voir le brochage GD32F305]({{ '/docs/gd32f305/' | relative_url }}) · [Sources SEGGER]({{ '/docs/sources/' | relative_url }})
+[Voir le brochage GD32F305](gd32f305.md) · [Sources SEGGER](sources.md)

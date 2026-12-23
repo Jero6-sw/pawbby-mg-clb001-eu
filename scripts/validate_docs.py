@@ -25,18 +25,21 @@ REQUIRED = [
 ]
 EXPECTED_PERMALINKS = {
     '/',
-    '/docs/vue-ensemble/',
-    '/docs/fonctionnement/',
-    '/docs/carte-electronique/',
-    '/docs/gd32f305/',
-    '/docs/wbr3/',
-    '/docs/uart/',
-    '/docs/jlink/',
-    '/docs/mesures/',
-    '/docs/sources/',
+    '/docs/vue-ensemble.html',
+    '/docs/fonctionnement.html',
+    '/docs/carte-electronique.html',
+    '/docs/gd32f305.html',
+    '/docs/wbr3.html',
+    '/docs/uart.html',
+    '/docs/jlink.html',
+    '/docs/mesures.html',
+    '/docs/sources.html',
 }
 
 errors = []
+config_text = (ROOT / '_config.yml').read_text(encoding='utf-8')
+if 'jekyll-relative-links' not in config_text:
+    errors.append('Plugin jekyll-relative-links absent')
 for relative in REQUIRED:
     if not (ROOT / relative).is_file():
         errors.append(f'Fichier requis absent : {relative}')
@@ -65,6 +68,8 @@ link_pattern = re.compile(r'\[[^\]]*\]\(([^)]+)\)')
 liquid_pattern = re.compile(r"\{\{\s*'([^']+)'\s*\|\s*relative_url\s*\}\}")
 for path in markdown_files + [ROOT / '_layouts/default.html', ROOT / '_includes/sidebar.html']:
     text = path.read_text(encoding='utf-8')
+    if path.suffix == '.md' and ('{{' in text or '}}' in text):
+        errors.append(f'Balise Liquid interdite dans {path.relative_to(ROOT)}')
     for match in link_pattern.finditer(text):
         target = match.group(1).strip()
         if not target or any(token in target for token in ('{{', '}}')):

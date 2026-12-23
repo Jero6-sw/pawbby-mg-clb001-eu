@@ -2,7 +2,7 @@
 layout: default
 title: "Sources techniques"
 description: "Documents officiels, rapports FCC, datasheets et notes d’application utilisés pour ce dossier."
-permalink: /docs/sources/
+permalink: /docs/sources.html
 eyebrow: "Références"
 ---
 

@@ -2,7 +2,7 @@
 layout: default
 title: "Lecture du firmware par UART"
 description: "Procédure de lecture via le bootloader série du GD32F305VCT6, sans effacement ni modification des protections."
-permalink: /docs/uart/
+permalink: /docs/uart.html
 eyebrow: "Récupération · Procédure conditionnelle"
 ---
 
@@ -59,7 +59,7 @@ sha256sum pawbby-gd32f305.bin
 
 ## En cas d’échec
 
-Ne pas enchaîner les tentatives destructives. Vérifier l’orientation RX/TX, la masse, le niveau 3,3 V, les états BOOT0/BOOT1, le reset et la référence exacte du MCU. Si la connexion échoue, consigner le message exact dans [le journal]({{ '/docs/mesures/' | relative_url }}).
+Ne pas enchaîner les tentatives destructives. Vérifier l’orientation RX/TX, la masse, le niveau 3,3 V, les états BOOT0/BOOT1, le reset et la référence exacte du MCU. Si la connexion échoue, consigner le message exact dans [le journal](mesures.md).
 
 ## Limites du dump
 
@@ -68,4 +68,4 @@ Ne pas enchaîner les tentatives destructives. Vérifier l’orientation RX/TX, 
 - Le firmware du WBR3 et les données de calibration peuvent se trouver ailleurs.
 - La présence d’un connecteur UART ne prouve pas qu’il est relié au bootloader du GD32.
 
-[Voir le brochage GD32F305]({{ '/docs/gd32f305/' | relative_url }}) · [Essayer la procédure J-Link/SWD]({{ '/docs/jlink/' | relative_url }})
+[Voir le brochage GD32F305](gd32f305.md) · [Essayer la procédure J-Link/SWD](jlink.md)

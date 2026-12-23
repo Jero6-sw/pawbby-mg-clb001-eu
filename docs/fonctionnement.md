@@ -2,7 +2,7 @@
 layout: default
 title: "Fonctionnement mécanique"
 description: "Cycle de nettoyage, capteurs, pesée, vue éclatée et codes d’erreur documentés."
-permalink: /docs/fonctionnement/
+permalink: /docs/fonctionnement.html
 eyebrow: "Comprendre le produit"
 ---
 
@@ -43,4 +43,4 @@ Support indiqué dans le manuel : **support@pawbby.com**.
 
 **[À confirmer]** Le dossier ne documente pas encore le couple moteur, le type exact des capteurs de poids, le câblage des infrarouges, ni la logique de sécurité logicielle. Ces éléments doivent être ajoutés à partir de mesures ou de documents sourcés, sans déduction à partir de la seule apparence des composants.
 
-[Voir la carte électronique]({{ '/docs/carte-electronique/' | relative_url }}) · [Consulter les sources]({{ '/docs/sources/' | relative_url }})
+[Voir la carte électronique](carte-electronique.md) · [Consulter les sources](sources.md)

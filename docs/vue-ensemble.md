@@ -2,7 +2,7 @@
 layout: default
 title: "Vue d’ensemble"
 description: "Identification de la Pawbby MG-CLB001-EU, variantes documentaires et architecture électronique supposée."
-permalink: /docs/vue-ensemble/
+permalink: /docs/vue-ensemble.html
 eyebrow: "Comprendre le produit"
 ---
 
@@ -63,7 +63,7 @@ Le manuel US indique aussi une plage de **4 à 40 °C**, une humidité de **30�
 
 ## Pages liées
 
-- [Fonctionnement mécanique]({{ '/docs/fonctionnement/' | relative_url }})
-- [Carte électronique et photos]({{ '/docs/carte-electronique/' | relative_url }})
-- [Fiche GD32F305]({{ '/docs/gd32f305/' | relative_url }})
-- [Fiche WBR3]({{ '/docs/wbr3/' | relative_url }})
+- [Fonctionnement mécanique](fonctionnement.md)
+- [Carte électronique et photos](carte-electronique.md)
+- [Fiche GD32F305](gd32f305.md)
+- [Fiche WBR3](wbr3.md)

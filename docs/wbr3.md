@@ -2,7 +2,7 @@
 layout: default
 title: "Module radio Tuya WBR3"
 description: "Identification FCC, caractéristiques radio, brochage et précautions d’intégration du module WBR3."
-permalink: /docs/wbr3/
+permalink: /docs/wbr3.html
 eyebrow: "Matériel · Connectivité"
 ---
 
@@ -66,4 +66,4 @@ Ces repères viennent de LibreTiny et concernent **le module WBR3 lui-même**, p
 
 **[À confirmer]** Ne pas utiliser ces points pour lire le GD32. Le firmware du WBR3, celui du GD32 et les données de calibration peuvent être stockés séparément.
 
-[Voir les sources WBR3]({{ '/docs/sources/' | relative_url }}) · [Procédure UART du MCU principal]({{ '/docs/uart/' | relative_url }})
+[Voir les sources WBR3](sources.md) · [Procédure UART du MCU principal](uart.md)

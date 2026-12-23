@@ -2,7 +2,7 @@
 layout: default
 title: "Mesures et journal"
 description: "Journal des révisions et modèles pour consigner les continuités, tensions, sondes et dumps."
-permalink: /docs/mesures/
+permalink: /docs/mesures.html
 eyebrow: "Contribuer · Traçabilité"
 ---
 
@@ -12,6 +12,7 @@ eyebrow: "Contribuer · Traçabilité"
 |---|---|---|---|
 | 0.1 | 2026-12-23 | Création du dossier technique à partir des échanges, documents publics et photos. | Informations étiquetées par niveau de preuve. |
 | 0.2 | 2026-12-23 | Migration vers un site GitHub/Jekyll et confirmation du MCU par le propriétaire. | **GD32F305VCT6 confirmé par le propriétaire** ; continuités toujours à mesurer. |
+| 0.3 | 2026-12-23 | Correction des liens Markdown et des images pour GitHub et Jekyll. | Liens relatifs standard ; aucune balise Liquid dans les Markdown. |
 
 ## Mesures prioritaires
 
@@ -65,4 +66,4 @@ Ne pas publier de jeton, de clé, d’adresse personnelle ou de métadonnée GPS
 
 ## Ajouter une entrée
 
-Ouvrir une [pull request]({{ site.repo_url }}/compare) avec les mesures, les messages d’erreur exacts et les sources. Ne jamais inclure une commande `erase`, `unlock` ou `unsecure` comme étape de lecture.
+Ouvrir une [pull request](https://github.com/Jero6-sw/pawbby-mg-clb001-eu/compare) avec les mesures, les messages d’erreur exacts et les sources. Ne jamais inclure une commande `erase`, `unlock` ou `unsecure` comme étape de lecture.
